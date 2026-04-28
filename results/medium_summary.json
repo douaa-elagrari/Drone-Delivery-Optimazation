@@ -1,0 +1,39 @@
+{
+  "instance": "medium",
+  "n_customers": 25,
+  "n_drones": 4,
+  "energy_results_wh": {
+    "Nearest Neighbour": 95.6584,
+    "Clarke-Wright": 151.9868,
+    "Local Search": 90.4712,
+    "Simulated Annealing": 90.4712
+  },
+  "improvement_pct": 5.42,
+  "collisions": 6,
+  "best_solution": {
+    "1": [
+      5,
+      13,
+      7
+    ],
+    "2": [
+      22,
+      18,
+      3,
+      10,
+      23
+    ],
+    "3": [
+      19,
+      1,
+      6
+    ],
+    "4": [
+      25,
+      9,
+      20,
+      15,
+      24
+    ]
+  }
+}

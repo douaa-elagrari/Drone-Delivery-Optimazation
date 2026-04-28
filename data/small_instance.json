@@ -1,0 +1,153 @@
+{
+  "depot": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "customers": [
+    {
+      "id": 1,
+      "x": 189.8,
+      "y": -1251.2,
+      "demand": 2.17,
+      "priority": 1
+    },
+    {
+      "id": 2,
+      "x": 2030.4,
+      "y": 1364.6,
+      "demand": 1.95,
+      "priority": 1
+    },
+    {
+      "id": 3,
+      "x": 894.7,
+      "y": 930.4,
+      "demand": 1.05,
+      "priority": 2
+    },
+    {
+      "id": 4,
+      "x": -1305.1,
+      "y": -1658.0,
+      "demand": 1.22,
+      "priority": 1
+    },
+    {
+      "id": 5,
+      "x": -414.7,
+      "y": -148.1,
+      "demand": 2.1,
+      "priority": 1
+    },
+    {
+      "id": 6,
+      "x": 54.9,
+      "y": -1078.6,
+      "demand": 2.43,
+      "priority": 2
+    },
+    {
+      "id": 7,
+      "x": 129.2,
+      "y": -716.7,
+      "demand": 1.27,
+      "priority": 1
+    },
+    {
+      "id": 8,
+      "x": 1019.9,
+      "y": 1486.4,
+      "demand": 1.91,
+      "priority": 2
+    },
+    {
+      "id": 9,
+      "x": -511.3,
+      "y": 990.8,
+      "demand": 1.28,
+      "priority": 1
+    },
+    {
+      "id": 10,
+      "x": 922.3,
+      "y": 981.1,
+      "demand": 0.72,
+      "priority": 1
+    },
+    {
+      "id": 11,
+      "x": -1967.8,
+      "y": 820.1,
+      "demand": 1.81,
+      "priority": 1
+    },
+    {
+      "id": 12,
+      "x": 1023.1,
+      "y": -1800.0,
+      "demand": 1.09,
+      "priority": 1
+    },
+    {
+      "id": 13,
+      "x": -250.0,
+      "y": -553.6,
+      "demand": 0.66,
+      "priority": 1
+    },
+    {
+      "id": 14,
+      "x": 405.3,
+      "y": -1715.4,
+      "demand": 1.82,
+      "priority": 1
+    },
+    {
+      "id": 15,
+      "x": -1499.8,
+      "y": 396.0,
+      "demand": 0.52,
+      "priority": 1
+    }
+  ],
+  "drones": [
+    {
+      "id": 1,
+      "battery_capacity_wh": 150.0,
+      "payload_capacity_kg": 5.0
+    },
+    {
+      "id": 2,
+      "battery_capacity_wh": 150.0,
+      "payload_capacity_kg": 5.0
+    },
+    {
+      "id": 3,
+      "battery_capacity_wh": 150.0,
+      "payload_capacity_kg": 5.0
+    },
+    {
+      "id": 4,
+      "battery_capacity_wh": 150.0,
+      "payload_capacity_kg": 5.0
+    }
+  ],
+  "no_fly_zones": [
+    {
+      "cx": 842.0,
+      "cy": -144.5,
+      "radius": 426.1
+    },
+    {
+      "cx": 1325.0,
+      "cy": 673.6,
+      "radius": 421.4
+    },
+    {
+      "cx": 296.0,
+      "cy": -980.2,
+      "radius": 212.3
+    }
+  ],
+  "grid_size": 5000.0
+}
